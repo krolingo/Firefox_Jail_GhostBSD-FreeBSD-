@@ -121,10 +121,3 @@ GhostBSD with stricter jail isolation does not. Therefore you must explicitly:
 
 1. Bind-mount the X11 socket.
 2. Expose audio/GPU via devfs.
-
----
-
-<footer>
-<p>Last updated: <span id="date"></span></p>
-<p><script>document.getElementById('date').textContent = new Date().toISOString().slice(0,10);</script></p>
-</footer>
